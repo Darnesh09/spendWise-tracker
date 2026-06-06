@@ -1,0 +1,8 @@
+{
+  "name": "SpendWise Tracker",
+  "description": "A premium personal finance tracker and dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
